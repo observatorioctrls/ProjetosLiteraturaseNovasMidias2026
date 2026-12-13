@@ -8,10 +8,10 @@ A mostra aproxima literatura, criação digital e experimentação com interface
 
 | Obra | Autoria | Licença |
 | --- | --- | --- |
-| [YouRelax](https://observatorioctrls.github.io/yourelax/) | Gabriella Piovani dos Santos | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br) |
-| [Rede de pousio](https://observatorioctrls.github.io/Rededepousio/) | Isabela Guilhen Lopes de Lima | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br) |
-| [A Poética do Adormecimento](https://observatorioctrls.github.io/APoeticadoAdormecimento/) | Júlia Maria Bonizio Ancheschi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br) |
-| [Não-Me-Esqueças](https://observatorioctrls.github.io/Nao-Me-Esquecas/) | Gabriela Langame Oliveira | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br) |
+| [YouRelax](https://github.com/observatorioctrls/YouRelax | Gabriella Piovani dos Santos | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br) |
+| [Rede de pousio](https://github.com/observatorioctrls/Rededepousio) | Isabela Guilhen Lopes de Lima | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br) |
+| [A Poética do Adormecimento](https://github.com/observatorioctrls/APoeticadoAdormecimento) | Júlia Maria Bonizio Ancheschi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br) |
+| [Não-Me-Esqueças](https://github.com/observatorioctrls/Nao-Me-Esquecas | Gabriela Langame Oliveira | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br) |
 
 ## Créditos
 
